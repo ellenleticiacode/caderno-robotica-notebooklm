@@ -20,7 +20,7 @@ O foco do estudo foi compreender:
 
 ---
 
-# � PASSO A PASSO DO DESAFIO
+# 🚀 PASSO A PASSO DO DESAFIO
 
 ## 1️⃣ ENTENDENDO O DESAFIO
 
@@ -93,9 +93,9 @@ As fontes utilizadas foram cuidadosamente selecionadas para oferecer:
 
 | Fonte | Link | Tipo | Justificativa |
 |-------|------|------|---------------|
-| Arduino Documentation | https://docs.arduino.cc/ | Oficial | Referência técnica completa |
-| Raspberry Pi Docs | https://www.raspberrypi.com/documentation/ | Oficial | Comparação com outras plataformas |
-| IBM Robotics | https://www.ibm.com/br-pt/topics/robotics | Artigo | Visão industrial e aplicações |
+| Arduino Documentation | [docs.arduino.cc](https://docs.arduino.cc/) | Oficial | Referência técnica completa |
+| Raspberry Pi Docs | [raspberrypi.com/documentation](https://www.raspberrypi.com/documentation/) | Oficial | Comparação com outras plataformas |
+| IBM Robotics | [ibm.com/br-pt/topics/robotics](https://www.ibm.com/br-pt/topics/robotics) | Artigo | Visão industrial e aplicações |
 | Materiais Acadêmicos | Apostilas universitárias | Textbook | Fundamentos teóricos |
 | Publicações Técnicas | Artigos sobre sensores | Journals | Detalhes técnicos |
 
@@ -273,13 +273,13 @@ Os formatos de estudo foram analisados para extrair **máximo valor**:
 
 ---
 
-# �📚 Fontes Utilizadas
+# 📚 Fontes Utilizadas
 
 ## Documentações e Materiais
 
-1. https://docs.arduino.cc/
-2. https://www.raspberrypi.com/documentation/
-3. https://www.ibm.com/br-pt/topics/robotics
+1. [Arduino Documentation](https://docs.arduino.cc/)
+2. [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/)
+3. [IBM - Robotics](https://www.ibm.com/br-pt/topics/robotics)
 4. Materiais acadêmicos sobre robótica educacional, automação industrial e sensores.
 5. Apostilas universitárias de introdução à robótica e sistemas embarcados.
 
