@@ -325,6 +325,12 @@ Você pode visualizar e explorar o Caderno Temático completo no NotebookLM atra
 - Possibilidades
 - Entendendo o Desafio
 
+<div align="center">
+
+### 🔗 [Acessar Notebook LM Completo](https://notebooklm.google.com/notebook/ac458ca8-379f-4a93-ba8e-fbfd1c2ab173/preview)
+
+</div>
+
 ---
 
 # 🤖 O que é Robótica?
